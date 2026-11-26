@@ -4,10 +4,10 @@ from setuptools import setup
 install_requires = ["Django>=2.2"]
 
 tests_require = [
-    "pysolr>=3.7.0",
-    "whoosh>=2.5.4,<3.0",
+    "pysolr>=3.11.0",
+    "whoosh>=2.7.4,<3.0",
     "python-dateutil",
-    "geopy==2.0.0",
+    "geopy==2.5.0",
     "nose",
     "coverage",
     "requests",
@@ -48,17 +48,16 @@ setup(
         "Operating System :: OS Independent",
         "Programming Language :: Python",
         "Programming Language :: Python :: 3",
-        "Programming Language :: Python :: 3.6",
-        "Programming Language :: Python :: 3.7",
-        "Programming Language :: Python :: 3.8",
-        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
         "Topic :: Utilities",
     ],
     zip_safe=False,
     install_requires=install_requires,
-    tests_require=tests_require,
     extras_require={
         "elasticsearch": ["elasticsearch>=5,<8"],
+        "test": tests_require,
     },
-    test_suite="test_haystack.run_tests.run_all",
 )
